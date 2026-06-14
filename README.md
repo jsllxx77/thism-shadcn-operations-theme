@@ -9,9 +9,10 @@ A complete shadcn/ui operations theme for thisM. The repository includes:
 - `tokens/shadcn-theme.json` as a machine-readable token source.
 - `preview/index.html` for a static local preview.
 
-The visual direction is a production monitoring interface: restrained surfaces,
-clear contrast, dense data cards, blue-green primary actions, amber warning
-states, and a first-class dark mode.
+The visual direction follows the shadcn dashboard reference: black and white as
+the dominant interface colors, restrained neutral surfaces, dense data cards,
+subtle borders, and a first-class dark mode. Green is reserved for success
+states only, not for the main brand/action color.
 
 ## Use With thisM
 
@@ -82,4 +83,3 @@ npm run validate
 
 This checks the thisM package contract, required shadcn token names, HSL token
 shape, and registry metadata.
-
