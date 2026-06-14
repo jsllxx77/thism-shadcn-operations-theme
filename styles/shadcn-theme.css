@@ -40,8 +40,8 @@
     --sidebar-ring: 240 5.9% 10%;
     --app-font-family: "Inter", "Fira Sans", "Segoe UI", sans-serif;
     --app-mono-font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", monospace;
-    --panel-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-    --panel-hover-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --panel-shadow: none;
+    --panel-hover-shadow: none;
   }
 
   .dark {
@@ -77,8 +77,8 @@
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 240 4.9% 83.9%;
-    --panel-shadow: 0 1px 3px rgba(0, 0, 0, 0.34);
-    --panel-hover-shadow: 0 8px 20px rgba(0, 0, 0, 0.42);
+    --panel-shadow: none;
+    --panel-hover-shadow: none;
   }
 
   * {

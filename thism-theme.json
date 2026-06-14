@@ -88,6 +88,6 @@
     "panelPadding": "1rem",
     "fontFamily": "\"Inter\", \"Fira Sans\", \"Segoe UI\", sans-serif",
     "monoFontFamily": "\"JetBrains Mono\", \"Fira Code\", \"SFMono-Regular\", monospace",
-    "shadow": "0 1px 3px rgba(0, 0, 0, 0.08)"
+    "shadow": "none"
   }
 }
