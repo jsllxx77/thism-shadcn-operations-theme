@@ -1,0 +1,106 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "thism-shadcn-operations-theme",
+  "type": "registry:theme",
+  "title": "thisM Shadcn Operations Theme",
+  "description": "A complete shadcn/ui operations dashboard theme with thisM runtime package support.",
+  "author": "jsllxx77",
+  "config": {
+    "style": "new-york",
+    "iconLibrary": "lucide",
+    "tailwind": {
+      "baseColor": "slate",
+      "cssVariables": true
+    }
+  },
+  "files": [
+    {
+      "path": "styles/shadcn-theme.css",
+      "type": "registry:style"
+    },
+    {
+      "path": "styles/shadcn-v4.css",
+      "type": "registry:style"
+    },
+    {
+      "path": "thism-theme.json",
+      "type": "registry:file"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-sans": "\"Inter\", \"Fira Sans\", \"Segoe UI\", sans-serif",
+      "font-mono": "\"JetBrains Mono\", \"Fira Code\", \"SFMono-Regular\", monospace"
+    },
+    "light": {
+      "background": "210 24% 98%",
+      "foreground": "222 33% 12%",
+      "card": "0 0% 100%",
+      "card-foreground": "222 33% 12%",
+      "popover": "0 0% 100%",
+      "popover-foreground": "222 33% 12%",
+      "primary": "174 72% 29%",
+      "primary-foreground": "180 40% 98%",
+      "secondary": "215 28% 93%",
+      "secondary-foreground": "222 30% 16%",
+      "muted": "215 28% 94%",
+      "muted-foreground": "215 12% 42%",
+      "accent": "204 86% 94%",
+      "accent-foreground": "214 84% 25%",
+      "destructive": "0 72% 51%",
+      "destructive-foreground": "0 0% 100%",
+      "border": "214 22% 86%",
+      "input": "214 22% 84%",
+      "ring": "174 72% 29%",
+      "chart-1": "174 72% 29%",
+      "chart-2": "214 84% 56%",
+      "chart-3": "142 52% 36%",
+      "chart-4": "38 92% 50%",
+      "chart-5": "262 68% 58%",
+      "sidebar": "214 28% 96%",
+      "sidebar-foreground": "222 30% 16%",
+      "sidebar-primary": "174 72% 29%",
+      "sidebar-primary-foreground": "180 40% 98%",
+      "sidebar-accent": "204 86% 94%",
+      "sidebar-accent-foreground": "214 84% 25%",
+      "sidebar-border": "214 22% 86%",
+      "sidebar-ring": "174 72% 29%",
+      "radius": "0.625rem"
+    },
+    "dark": {
+      "background": "222 36% 8%",
+      "foreground": "210 26% 94%",
+      "card": "222 30% 11%",
+      "card-foreground": "210 26% 94%",
+      "popover": "222 30% 11%",
+      "popover-foreground": "210 26% 94%",
+      "primary": "174 58% 48%",
+      "primary-foreground": "222 36% 8%",
+      "secondary": "222 22% 17%",
+      "secondary-foreground": "210 24% 92%",
+      "muted": "222 22% 16%",
+      "muted-foreground": "214 14% 67%",
+      "accent": "214 40% 20%",
+      "accent-foreground": "204 90% 88%",
+      "destructive": "0 63% 52%",
+      "destructive-foreground": "0 0% 100%",
+      "border": "222 18% 23%",
+      "input": "222 18% 21%",
+      "ring": "174 58% 48%",
+      "chart-1": "174 58% 48%",
+      "chart-2": "214 86% 66%",
+      "chart-3": "142 45% 48%",
+      "chart-4": "38 92% 60%",
+      "chart-5": "262 78% 72%",
+      "sidebar": "222 32% 10%",
+      "sidebar-foreground": "210 26% 94%",
+      "sidebar-primary": "174 58% 48%",
+      "sidebar-primary-foreground": "222 36% 8%",
+      "sidebar-accent": "214 40% 20%",
+      "sidebar-accent-foreground": "204 90% 88%",
+      "sidebar-border": "222 18% 23%",
+      "sidebar-ring": "174 58% 48%"
+    }
+  }
+}
+

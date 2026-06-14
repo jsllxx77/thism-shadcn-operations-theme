@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>thisM Shadcn Operations Theme Preview</title>
+    <link rel="stylesheet" href="./preview.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="toolbar">
+        <div>
+          <p class="eyebrow">thisM theme preview</p>
+          <h1>Shadcn Operations</h1>
+        </div>
+        <div class="toolbar-actions">
+          <button class="button button-outline" type="button">Light</button>
+          <button class="button button-primary" type="button">Dark Ready</button>
+        </div>
+      </section>
+
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Runtime dashboard theme</p>
+          <h2>Dense monitoring surfaces with calm operational contrast.</h2>
+          <p>
+            Built for server inventory, health tables, alert thresholds, and
+            repeated admin workflows. The theme keeps emphasis on status,
+            trend, and action hierarchy.
+          </p>
+        </div>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-label">Online nodes</span>
+            <strong>128</strong>
+            <span class="metric-good">+12 healthy</span>
+          </article>
+          <article>
+            <span class="metric-label">CPU p95</span>
+            <strong>61%</strong>
+            <span class="metric-warn">watching 4 nodes</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="card-header">
+            <h3>Node inventory</h3>
+            <span class="badge">Live</span>
+          </div>
+          <div class="rows">
+            <div class="row">
+              <span>hk-edge-01</span>
+              <strong class="metric-good">Online</strong>
+            </div>
+            <div class="row">
+              <span>sg-worker-04</span>
+              <strong>Normal</strong>
+            </div>
+            <div class="row">
+              <span>jp-db-02</span>
+              <strong class="metric-warn">High IO</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Chart tokens</h3>
+            <span class="badge badge-muted">5 colors</span>
+          </div>
+          <div class="chart-bars" aria-label="Theme chart color preview">
+            <span style="--height: 72%; --bar: hsl(var(--chart-1))"></span>
+            <span style="--height: 52%; --bar: hsl(var(--chart-2))"></span>
+            <span style="--height: 64%; --bar: hsl(var(--chart-3))"></span>
+            <span style="--height: 44%; --bar: hsl(var(--chart-4))"></span>
+            <span style="--height: 58%; --bar: hsl(var(--chart-5))"></span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Controls</h3>
+            <span class="badge badge-muted">shadcn</span>
+          </div>
+          <div class="control-stack">
+            <label>
+              Alert threshold
+              <input value="85%" />
+            </label>
+            <button class="button button-primary" type="button">Save policy</button>
+            <button class="button button-outline" type="button">Run check</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
+

@@ -1,0 +1,30 @@
+{
+  "name": "thisM Shadcn Operations",
+  "id": "shadcn-operations",
+  "radius": "0.625rem",
+  "fonts": {
+    "sans": "\"Inter\", \"Fira Sans\", \"Segoe UI\", sans-serif",
+    "mono": "\"JetBrains Mono\", \"Fira Code\", \"SFMono-Regular\", monospace"
+  },
+  "modes": {
+    "light": {
+      "background": "210 24% 98%",
+      "foreground": "222 33% 12%",
+      "card": "0 0% 100%",
+      "primary": "174 72% 29%",
+      "accent": "204 86% 94%",
+      "warning": "38 92% 50%",
+      "success": "142 52% 36%"
+    },
+    "dark": {
+      "background": "222 36% 8%",
+      "foreground": "210 26% 94%",
+      "card": "222 30% 11%",
+      "primary": "174 58% 48%",
+      "accent": "214 40% 20%",
+      "warning": "38 92% 60%",
+      "success": "142 45% 48%"
+    }
+  }
+}
+

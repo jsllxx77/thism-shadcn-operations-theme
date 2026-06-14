@@ -1,0 +1,20 @@
+{
+  "name": "thism-shadcn-operations-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete shadcn/ui operations theme package for thisM.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-theme.mjs",
+    "build": "node scripts/build-release.mjs"
+  },
+  "keywords": [
+    "thism",
+    "shadcn",
+    "theme",
+    "dashboard",
+    "operations"
+  ],
+  "license": "MIT"
+}
+
