@@ -1,6 +1,6 @@
 {
   "name": "thism-shadcn-operations-theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A complete shadcn/ui operations theme package for thisM.",
   "type": "module",
@@ -17,4 +17,3 @@
   ],
   "license": "MIT"
 }
-
