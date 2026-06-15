@@ -60,6 +60,19 @@ function assert(condition, message) {
   }
 }
 
+function parseHslLightness(value) {
+  const parts = value.trim().split(/\s+/)
+  return Number.parseFloat(parts[2])
+}
+
+function assertLightSurfaceHierarchy(tokens) {
+  assert(tokens.background !== tokens.card, "light.background and light.card must create separate surface layers")
+  assert(parseHslLightness(tokens.card) < 100, "light.card must avoid pure white")
+  assert(parseHslLightness(tokens.border) <= 86, "light.border must be visible against light card surfaces")
+  assert(tokens.input === tokens.border, "light.input should match light.border for consistent control outlines")
+  assert(tokens["sidebar-border"] === tokens.border, "light.sidebar-border should match light.border")
+}
+
 function validateTokenSet(name, tokens) {
   assert(tokens && typeof tokens === "object" && !Array.isArray(tokens), `${name} tokens must be an object`)
 
@@ -82,6 +95,7 @@ assert(typeof theme.name === "string" && theme.name.length > 0 && theme.name.len
 assert(typeof theme.accent === "string" && hexPattern.test(theme.accent), "theme accent must be #RRGGBB")
 validateTokenSet("light", theme.tokens?.light)
 validateTokenSet("dark", theme.tokens?.dark)
+assertLightSurfaceHierarchy(theme.tokens.light)
 
 const registry = readJson("registry-item.json")
 assert(registry.$schema === "https://ui.shadcn.com/schema/registry-item.json", "registry schema is required")
@@ -89,4 +103,3 @@ assert(registry.type === "registry:theme", "registry item must be registry:theme
 assert(registry.cssVars?.light && registry.cssVars?.dark, "registry item must expose light and dark cssVars")
 
 console.log("Theme package is valid.")
-

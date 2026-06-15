@@ -8,11 +8,11 @@
   },
   "modes": {
     "light": {
-      "background": "0 0% 100%",
+      "background": "240 6% 96%",
       "foreground": "240 10% 3.9%",
-      "card": "0 0% 100%",
+      "card": "240 6% 99%",
       "primary": "240 5.9% 10%",
-      "accent": "240 4.8% 95.9%",
+      "accent": "240 5% 92%",
       "warning": "38 92% 50%",
       "success": "142 52% 36%"
     },

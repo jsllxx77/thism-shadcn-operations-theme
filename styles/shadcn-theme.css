@@ -6,42 +6,42 @@
 @layer base {
   :root {
     --radius: 0.625rem;
-    --background: 0 0% 100%;
+    --background: 240 6% 96%;
     --foreground: 240 10% 3.9%;
-    --card: 0 0% 100%;
+    --card: 240 6% 99%;
     --card-foreground: 240 10% 3.9%;
-    --popover: 0 0% 100%;
+    --popover: 240 6% 99%;
     --popover-foreground: 240 10% 3.9%;
     --primary: 240 5.9% 10%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 240 4.8% 95.9%;
+    --secondary: 240 5% 92%;
     --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
+    --muted: 240 5% 92%;
     --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
+    --accent: 240 5% 92%;
     --accent-foreground: 240 5.9% 10%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
+    --border: 240 6% 84%;
+    --input: 240 6% 84%;
     --ring: 240 5.9% 10%;
     --chart-1: 240 5.9% 10%;
     --chart-2: 240 3.8% 46.1%;
     --chart-3: 240 5% 64.9%;
     --chart-4: 240 4.9% 83.9%;
-    --chart-5: 240 4.8% 95.9%;
-    --sidebar: 0 0% 98%;
+    --chart-5: 240 5% 92%;
+    --sidebar: 240 6% 95%;
     --sidebar-foreground: 240 10% 3.9%;
     --sidebar-primary: 240 5.9% 10%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent: 240 5% 92%;
     --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 240 5.9% 90%;
+    --sidebar-border: 240 6% 84%;
     --sidebar-ring: 240 5.9% 10%;
     --app-font-family: "Inter", "Fira Sans", "Segoe UI", sans-serif;
     --app-mono-font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", monospace;
-    --panel-shadow: none;
-    --panel-hover-shadow: none;
+    --panel-shadow: 0 1px 2px hsl(var(--foreground) / 0.06);
+    --panel-hover-shadow: 0 2px 8px hsl(var(--foreground) / 0.08);
   }
 
   .dark {
