@@ -1,7 +1,7 @@
 {
   "type": "thism-theme",
   "version": 1,
-  "id": "shadcn-operations",
+  "id": "shadcn-operations-v2",
   "name": "Shadcn Operations",
   "description": "A complete neutral shadcn/ui dashboard theme for thisM.",
   "accent": "#18181b",
